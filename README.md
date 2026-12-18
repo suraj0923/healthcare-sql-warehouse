@@ -1,5 +1,12 @@
 # Hospital utilization by age and prior admissions
 
+[Interactive results](https://suraj0923.github.io/healthcare-sql-warehouse/) · [Dashboard source](docs/index.html)
+
+```mermaid
+flowchart TD
+    CSV --> Staging --> Facts --> Cohorts --> Export
+```
+
 Among encounters for people aged 60–69, how often did an early return follow discharge?
 
 | Prior inpatient stays | Encounters | Early returns | Rate |
@@ -33,3 +40,7 @@ ORDER BY return_pct DESC;
 ```
 
 Return means the source label <30. The denominator includes every encounter in the group. Patients may occur in more than one group, so distinct patient counts cannot be added across groups. Mean days measures length of stay.
+
+## Verification and container
+
+Run `python3 -m unittest` in the project environment. Build the aggregate dashboard with `docker build -t portfolio-demo .` and start it with `docker run --rm -p 127.0.0.1:8080:8080 portfolio-demo`. Open http://localhost:8080. The image serves only the saved dashboard. Rerunning the analysis does not update the static snapshot.
