@@ -52,3 +52,7 @@ After building hospital.db, run `python3 compare.py`. Resampling whole patients 
 ## Power BI report recipe
 
 Import summary.csv as Utilization. Set prior and age_band to text and encounters and returns to whole numbers. Add [measures.dax](measures.dax) one measure at a time. Format Return Rate and Age Benchmark as percentages. Use age_band on matrix rows and prior on columns, with Return Rate and Gap in Points as values. Add two cards for Encounters and Early Returns. With no filters expect 101,766 and 11,357. Never sum the patients column across cells. This is a report specification, not a PBIX file.
+
+## Reconciliation before commit
+
+The loader independently rereads a seekable CSV and compares encounters, early returns and bed days by age and utilization bucket. A mismatch aborts the transaction even when overall row counts match. The test suite swaps two outcome labels to demonstrate this failure.

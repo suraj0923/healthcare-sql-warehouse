@@ -25,3 +25,9 @@ class WarehouseTests(unittest.TestCase):
         from compare import contrast
         build(self.db, io.StringIO(self.csv.replace(",A,", ",[60-70),")))
         self.assertEqual(contrast(self.db, 10)["points"], 100)
+
+    def test_same_count_wrong_cohort(self):
+        from reconcile import verify
+        self.db.execute("UPDATE encounter SET early=1-early")
+        with self.assertRaises(ValueError):
+            verify(self.db, io.StringIO(self.csv))

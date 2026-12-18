@@ -1,4 +1,5 @@
 """Rebuild the SQLite warehouse in one transaction."""
+from reconcile import verify
 import csv
 import sqlite3
 import sys
@@ -8,6 +9,7 @@ COLUMNS = "encounter_id patient_nbr age number_inpatient time_in_hospital readmi
 
 
 def build(db, stream):
+    start = stream.tell()
     db.execute("PRAGMA foreign_keys=ON")
     db.execute("DROP TABLE IF EXISTS temp.staging")
     db.execute("CREATE TEMP TABLE staging(encounter_id TEXT PRIMARY KEY NOT NULL CHECK(trim(encounter_id)<>''), patient_nbr, age, number_inpatient, time_in_hospital, readmitted)")
@@ -20,6 +22,8 @@ def build(db, stream):
         raise ValueError("Empty source")
     with db:
         db.executescript(Path(__file__).with_name("warehouse.sql").read_text())
+        stream.seek(start)
+        verify(db, stream)
         loaded = db.execute("SELECT SUM(encounters) FROM utilization").fetchone()[0]
         if loaded != count:
             raise ValueError("Counts do not reconcile")
