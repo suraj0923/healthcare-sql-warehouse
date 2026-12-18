@@ -43,4 +43,12 @@ Return means the source label <30. The denominator includes every encounter in t
 
 ## Verification and container
 
-Run `python3 -m unittest` in the project environment. Build the aggregate dashboard with `docker build -t portfolio-demo .` and start it with `docker run --rm -p 127.0.0.1:8080:8080 portfolio-demo`. Open http://localhost:8080. The image serves only the saved dashboard. Rerunning the analysis does not update the static snapshot.
+Run `python3 -m unittest` in the project environment. Build the aggregate dashboard with `docker build -t portfolio-demo .` and start it with `docker run --rm -p 127.0.0.1:8080:8080 portfolio-demo`. Open http://localhost:8080. The image serves a browser application and aggregate snapshots. Regenerating analysis files does not automatically refresh the embedded data.
+
+## Does the difference persist across resampled patients?
+
+After building hospital.db, run `python3 compare.py`. Resampling whole patients 500 times gives a 95% percentile interval of 10.74–14.27 percentage points around the 12.60-point age 60–69 contrast. This exploratory contrast excludes zero under this resampling scheme. The groups are unadjusted and the analysis cannot establish a causal effect.
+
+## Power BI report recipe
+
+Import summary.csv as Utilization. Set prior and age_band to text and encounters and returns to whole numbers. Add [measures.dax](measures.dax) one measure at a time. Format Return Rate and Age Benchmark as percentages. Use age_band on matrix rows and prior on columns, with Return Rate and Gap in Points as values. Add two cards for Encounters and Early Returns. With no filters expect 101,766 and 11,357. Never sum the patients column across cells. This is a report specification, not a PBIX file.

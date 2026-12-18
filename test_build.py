@@ -20,3 +20,8 @@ class WarehouseTests(unittest.TestCase):
         with self.assertRaises(sqlite3.IntegrityError):
             build(self.db, io.StringIO(self.csv.replace("NO","?")))
         self.assertEqual(self.db.execute("SELECT COUNT(*) FROM encounter").fetchone()[0],2)
+
+    def test_contrast(self):
+        from compare import contrast
+        build(self.db, io.StringIO(self.csv.replace(",A,", ",[60-70),")))
+        self.assertEqual(contrast(self.db, 10)["points"], 100)

@@ -1,0 +1,10 @@
+// Create each measure separately on the Utilization table.
+Encounters = SUM(Utilization[encounters])
+
+Early Returns = SUM(Utilization[returns])
+
+Return Rate = DIVIDE([Early Returns], [Encounters])
+
+Age Benchmark = CALCULATE([Return Rate], REMOVEFILTERS(Utilization[prior]))
+
+Gap in Points = 100 * ([Return Rate] - [Age Benchmark])

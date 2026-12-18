@@ -12,6 +12,7 @@ jobs:
           python-version: '3.14'
       - run: if test -f train.py; then python -m pip install -r requirements.txt; fi
       - run: python -m unittest discover -v
+      - run: node check-dashboard.js docs/index.html
       - run: docker build -t dashboard .
       - name: Verify dashboard after server startup
         run: |
