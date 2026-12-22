@@ -1,0 +1,768 @@
+{
+  "totals": {
+    "encounters": 99343,
+    "returns": 11314,
+    "patients": 69990
+  },
+  "raw_encounters": 101766,
+  "contrast": {
+    "points": 13.036193169101631,
+    "lower": 11.236268348628789,
+    "upper": 14.765381678575656,
+    "valid_draws": 500
+  },
+  "utilization": [
+    {
+      "age_band": "[0-10)",
+      "prior": "0",
+      "encounters": 148,
+      "patients": 147,
+      "returns": 2,
+      "mean_days": 2.58,
+      "return_pct": 1.35,
+      "age_pct": 1.88,
+      "low": 0.37,
+      "high": 4.79
+    },
+    {
+      "age_band": "[10-20)",
+      "prior": "0",
+      "encounters": 509,
+      "patients": 494,
+      "returns": 19,
+      "mean_days": 2.82,
+      "return_pct": 3.73,
+      "age_pct": 5.8,
+      "low": 2.4,
+      "high": 5.76
+    },
+    {
+      "age_band": "[10-20)",
+      "prior": "1",
+      "encounters": 97,
+      "patients": 89,
+      "returns": 7,
+      "mean_days": 3.54,
+      "return_pct": 7.22,
+      "age_pct": 5.8,
+      "low": 3.54,
+      "high": 14.15
+    },
+    {
+      "age_band": "[10-20)",
+      "prior": "2+",
+      "encounters": 84,
+      "patients": 43,
+      "returns": 14,
+      "mean_days": 5.06,
+      "return_pct": 16.67,
+      "age_pct": 5.8,
+      "low": 10.2,
+      "high": 26.05
+    },
+    {
+      "age_band": "[20-30)",
+      "prior": "0",
+      "encounters": 1051,
+      "patients": 1025,
+      "returns": 58,
+      "mean_days": 3.46,
+      "return_pct": 5.52,
+      "age_pct": 14.31,
+      "low": 4.29,
+      "high": 7.07
+    },
+    {
+      "age_band": "[20-30)",
+      "prior": "1",
+      "encounters": 241,
+      "patients": 216,
+      "returns": 42,
+      "mean_days": 3.64,
+      "return_pct": 17.43,
+      "age_pct": 14.31,
+      "low": 13.16,
+      "high": 22.72
+    },
+    {
+      "age_band": "[20-30)",
+      "prior": "2+",
+      "encounters": 357,
+      "patients": 118,
+      "returns": 136,
+      "mean_days": 3.83,
+      "return_pct": 38.1,
+      "age_pct": 14.31,
+      "low": 33.21,
+      "high": 43.23
+    },
+    {
+      "age_band": "[30-40)",
+      "prior": "0",
+      "encounters": 2549,
+      "patients": 2465,
+      "returns": 164,
+      "mean_days": 3.6,
+      "return_pct": 6.43,
+      "age_pct": 11.26,
+      "low": 5.55,
+      "high": 7.45
+    },
+    {
+      "age_band": "[30-40)",
+      "prior": "1",
+      "encounters": 579,
+      "patients": 523,
+      "returns": 77,
+      "mean_days": 4.13,
+      "return_pct": 13.3,
+      "age_pct": 11.26,
+      "low": 10.77,
+      "high": 16.31
+    },
+    {
+      "age_band": "[30-40)",
+      "prior": "2+",
+      "encounters": 636,
+      "patients": 299,
+      "returns": 183,
+      "mean_days": 4.31,
+      "return_pct": 28.77,
+      "age_pct": 11.26,
+      "low": 25.39,
+      "high": 32.41
+    },
+    {
+      "age_band": "[40-50)",
+      "prior": "0",
+      "encounters": 6484,
+      "patients": 6212,
+      "returns": 457,
+      "mean_days": 3.79,
+      "return_pct": 7.05,
+      "age_pct": 10.66,
+      "low": 6.45,
+      "high": 7.7
+    },
+    {
+      "age_band": "[40-50)",
+      "prior": "1",
+      "encounters": 1591,
+      "patients": 1475,
+      "returns": 201,
+      "mean_days": 4.27,
+      "return_pct": 12.63,
+      "age_pct": 10.66,
+      "low": 11.09,
+      "high": 14.36
+    },
+    {
+      "age_band": "[40-50)",
+      "prior": "2+",
+      "encounters": 1532,
+      "patients": 739,
+      "returns": 366,
+      "mean_days": 4.84,
+      "return_pct": 23.89,
+      "age_pct": 10.66,
+      "low": 21.82,
+      "high": 26.09
+    },
+    {
+      "age_band": "[50-60)",
+      "prior": "0",
+      "encounters": 11693,
+      "patients": 11209,
+      "returns": 799,
+      "mean_days": 3.91,
+      "return_pct": 6.83,
+      "age_pct": 9.77,
+      "low": 6.39,
+      "high": 7.3
+    },
+    {
+      "age_band": "[50-60)",
+      "prior": "1",
+      "encounters": 3051,
+      "patients": 2816,
+      "returns": 365,
+      "mean_days": 4.37,
+      "return_pct": 11.96,
+      "age_pct": 9.77,
+      "low": 10.86,
+      "high": 13.16
+    },
+    {
+      "age_band": "[50-60)",
+      "prior": "2+",
+      "encounters": 2316,
+      "patients": 1276,
+      "returns": 503,
+      "mean_days": 4.87,
+      "return_pct": 21.72,
+      "age_pct": 9.77,
+      "low": 20.09,
+      "high": 23.44
+    },
+    {
+      "age_band": "[60-70)",
+      "prior": "0",
+      "encounters": 14825,
+      "patients": 14148,
+      "returns": 1272,
+      "mean_days": 4.18,
+      "return_pct": 8.58,
+      "age_pct": 11.3,
+      "low": 8.14,
+      "high": 9.04
+    },
+    {
+      "age_band": "[60-70)",
+      "prior": "1",
+      "encounters": 4190,
+      "patients": 3866,
+      "returns": 563,
+      "mean_days": 4.65,
+      "return_pct": 13.44,
+      "age_pct": 11.3,
+      "low": 12.44,
+      "high": 14.5
+    },
+    {
+      "age_band": "[60-70)",
+      "prior": "2+",
+      "encounters": 3044,
+      "patients": 1737,
+      "returns": 658,
+      "mean_days": 4.9,
+      "return_pct": 21.62,
+      "age_pct": 11.3,
+      "low": 20.19,
+      "high": 23.11
+    },
+    {
+      "age_band": "[70-80)",
+      "prior": "0",
+      "encounters": 16673,
+      "patients": 15810,
+      "returns": 1627,
+      "mean_days": 4.42,
+      "return_pct": 9.76,
+      "age_pct": 12.06,
+      "low": 9.32,
+      "high": 10.22
+    },
+    {
+      "age_band": "[70-80)",
+      "prior": "1",
+      "encounters": 5148,
+      "patients": 4808,
+      "returns": 706,
+      "mean_days": 4.8,
+      "return_pct": 13.71,
+      "age_pct": 12.06,
+      "low": 12.8,
+      "high": 14.68
+    },
+    {
+      "age_band": "[70-80)",
+      "prior": "2+",
+      "encounters": 3510,
+      "patients": 2186,
+      "returns": 721,
+      "mean_days": 4.96,
+      "return_pct": 20.54,
+      "age_pct": 12.06,
+      "low": 19.24,
+      "high": 21.91
+    },
+    {
+      "age_band": "[80-90)",
+      "prior": "0",
+      "encounters": 10575,
+      "patients": 9981,
+      "returns": 1111,
+      "mean_days": 4.65,
+      "return_pct": 10.51,
+      "age_pct": 12.57,
+      "low": 9.94,
+      "high": 11.1
+    },
+    {
+      "age_band": "[80-90)",
+      "prior": "1",
+      "encounters": 3535,
+      "patients": 3259,
+      "returns": 486,
+      "mean_days": 5.02,
+      "return_pct": 13.75,
+      "age_pct": 12.57,
+      "low": 12.65,
+      "high": 14.92
+    },
+    {
+      "age_band": "[80-90)",
+      "prior": "2+",
+      "encounters": 2324,
+      "patients": 1484,
+      "returns": 468,
+      "mean_days": 5.11,
+      "return_pct": 20.14,
+      "age_pct": 12.57,
+      "low": 18.56,
+      "high": 21.82
+    },
+    {
+      "age_band": "[90-100)",
+      "prior": "0",
+      "encounters": 1738,
+      "patients": 1652,
+      "returns": 181,
+      "mean_days": 4.75,
+      "return_pct": 10.41,
+      "age_pct": 11.9,
+      "low": 9.06,
+      "high": 11.94
+    },
+    {
+      "age_band": "[90-100)",
+      "prior": "1",
+      "encounters": 541,
+      "patients": 505,
+      "returns": 68,
+      "mean_days": 4.93,
+      "return_pct": 12.57,
+      "age_pct": 11.9,
+      "low": 10.04,
+      "high": 15.63
+    },
+    {
+      "age_band": "[90-100)",
+      "prior": "2+",
+      "encounters": 310,
+      "patients": 193,
+      "returns": 59,
+      "mean_days": 4.67,
+      "return_pct": 19.03,
+      "age_pct": 11.9,
+      "low": 15.05,
+      "high": 23.77
+    }
+  ],
+  "suppressed_cells": 2,
+  "segments": [
+    {
+      "dimension": "Admission source",
+      "segment": "Emergency room",
+      "encounters": 55850,
+      "returns": 6690,
+      "return_pct": 11.98,
+      "low": 11.71,
+      "high": 12.25
+    },
+    {
+      "dimension": "Admission source",
+      "segment": "Other or unknown",
+      "encounters": 6874,
+      "returns": 741,
+      "return_pct": 10.78,
+      "low": 10.07,
+      "high": 11.53
+    },
+    {
+      "dimension": "Admission source",
+      "segment": "Referral",
+      "encounters": 30434,
+      "returns": 3260,
+      "return_pct": 10.71,
+      "low": 10.37,
+      "high": 11.06
+    },
+    {
+      "dimension": "Admission source",
+      "segment": "Transfer",
+      "encounters": 6185,
+      "returns": 623,
+      "return_pct": 10.07,
+      "low": 9.35,
+      "high": 10.85
+    },
+    {
+      "dimension": "Admission type",
+      "segment": "Elective",
+      "encounters": 18668,
+      "returns": 1958,
+      "return_pct": 10.49,
+      "low": 10.06,
+      "high": 10.94
+    },
+    {
+      "dimension": "Admission type",
+      "segment": "Emergency",
+      "encounters": 52371,
+      "returns": 6194,
+      "return_pct": 11.83,
+      "low": 11.55,
+      "high": 12.11
+    },
+    {
+      "dimension": "Admission type",
+      "segment": "Unknown",
+      "encounters": 10144,
+      "returns": 1103,
+      "return_pct": 10.87,
+      "low": 10.28,
+      "high": 11.49
+    },
+    {
+      "dimension": "Admission type",
+      "segment": "Urgent",
+      "encounters": 18132,
+      "returns": 2058,
+      "return_pct": 11.35,
+      "low": 10.9,
+      "high": 11.82
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Home",
+      "encounters": 60234,
+      "returns": 5602,
+      "return_pct": 9.3,
+      "low": 9.07,
+      "high": 9.53
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Home with care",
+      "encounters": 13010,
+      "returns": 1653,
+      "return_pct": 12.71,
+      "low": 12.14,
+      "high": 13.29
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Hospital or rehab transfer",
+      "encounters": 5951,
+      "returns": 1259,
+      "return_pct": 21.16,
+      "low": 20.14,
+      "high": 22.21
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Left against advice",
+      "encounters": 623,
+      "returns": 90,
+      "return_pct": 14.45,
+      "low": 11.9,
+      "high": 17.42
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Nursing facility",
+      "encounters": 14817,
+      "returns": 2157,
+      "return_pct": 14.56,
+      "low": 14.0,
+      "high": 15.13
+    },
+    {
+      "dimension": "Discharge destination",
+      "segment": "Unknown",
+      "encounters": 4680,
+      "returns": 551,
+      "return_pct": 11.77,
+      "low": 10.88,
+      "high": 12.73
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Circulatory",
+      "encounters": 29681,
+      "returns": 3469,
+      "return_pct": 11.69,
+      "low": 11.33,
+      "high": 12.06
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Diabetes",
+      "encounters": 8661,
+      "returns": 1135,
+      "return_pct": 13.1,
+      "low": 12.41,
+      "high": 13.83
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Digestive",
+      "encounters": 9333,
+      "returns": 1010,
+      "return_pct": 10.82,
+      "low": 10.21,
+      "high": 11.47
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Genitourinary",
+      "encounters": 5002,
+      "returns": 552,
+      "return_pct": 11.04,
+      "low": 10.2,
+      "high": 11.93
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Injury",
+      "encounters": 6853,
+      "returns": 850,
+      "return_pct": 12.4,
+      "low": 11.64,
+      "high": 13.2
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Musculoskeletal",
+      "encounters": 4935,
+      "returns": 471,
+      "return_pct": 9.54,
+      "low": 8.76,
+      "high": 10.4
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Neoplasm",
+      "encounters": 3131,
+      "returns": 341,
+      "return_pct": 10.89,
+      "low": 9.85,
+      "high": 12.03
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Other",
+      "encounters": 17793,
+      "returns": 2079,
+      "return_pct": 11.68,
+      "low": 11.22,
+      "high": 12.16
+    },
+    {
+      "dimension": "Primary diagnosis",
+      "segment": "Respiratory",
+      "encounters": 13934,
+      "returns": 1402,
+      "return_pct": 10.06,
+      "low": 9.57,
+      "high": 10.57
+    }
+  ],
+  "suppressed_segments": 4,
+  "adjusted": [
+    {
+      "discharge": "Hospital or rehab transfer",
+      "encounters": 5951,
+      "crude_pct": 21.16,
+      "age_adjusted_pct": 21.05,
+      "age_weight_covered_pct": 99.1
+    },
+    {
+      "discharge": "Nursing facility",
+      "encounters": 14817,
+      "crude_pct": 14.56,
+      "age_adjusted_pct": 15.45,
+      "age_weight_covered_pct": 97.5
+    },
+    {
+      "discharge": "Left against advice",
+      "encounters": 623,
+      "crude_pct": 14.45,
+      "age_adjusted_pct": 14.67,
+      "age_weight_covered_pct": 80.0
+    },
+    {
+      "discharge": "Home with care",
+      "encounters": 13010,
+      "crude_pct": 12.71,
+      "age_adjusted_pct": 12.81,
+      "age_weight_covered_pct": 99.1
+    },
+    {
+      "discharge": "Unknown",
+      "encounters": 4680,
+      "crude_pct": 11.77,
+      "age_adjusted_pct": 11.82,
+      "age_weight_covered_pct": 99.1
+    },
+    {
+      "discharge": "Home",
+      "encounters": 60234,
+      "crude_pct": 9.3,
+      "age_adjusted_pct": 9.4,
+      "age_weight_covered_pct": 100.0
+    }
+  ],
+  "cohort": [
+    {
+      "prior": "0",
+      "all_encounters": 67630,
+      "all_return_pct": 8.44,
+      "eligible_encounters": 66245,
+      "eligible_return_pct": 8.59
+    },
+    {
+      "prior": "1",
+      "all_encounters": 19521,
+      "all_return_pct": 12.92,
+      "eligible_encounters": 18984,
+      "eligible_return_pct": 13.25
+    },
+    {
+      "prior": "2+",
+      "all_encounters": 14615,
+      "all_return_pct": 21.4,
+      "eligible_encounters": 14114,
+      "eligible_return_pct": 22.02
+    }
+  ],
+  "patients": [
+    {
+      "encounters_per_patient": "1",
+      "patients": 53649,
+      "encounters": 53649,
+      "returns": 2287,
+      "patient_share_pct": 76.65,
+      "return_share_pct": 20.21
+    },
+    {
+      "encounters_per_patient": "2",
+      "patients": 10218,
+      "encounters": 20436,
+      "returns": 3108,
+      "patient_share_pct": 14.6,
+      "return_share_pct": 27.47
+    },
+    {
+      "encounters_per_patient": "3",
+      "patients": 3233,
+      "encounters": 9699,
+      "returns": 1882,
+      "patient_share_pct": 4.62,
+      "return_share_pct": 16.63
+    },
+    {
+      "encounters_per_patient": "4+",
+      "patients": 2890,
+      "encounters": 15559,
+      "returns": 4037,
+      "patient_share_pct": 4.13,
+      "return_share_pct": 35.68
+    }
+  ],
+  "concentration": [
+    {
+      "position": 1,
+      "diagnosis": "Circulatory",
+      "returns": 3469,
+      "cumulative_return_pct": 30.66
+    },
+    {
+      "position": 2,
+      "diagnosis": "Other",
+      "returns": 2079,
+      "cumulative_return_pct": 49.04
+    },
+    {
+      "position": 3,
+      "diagnosis": "Respiratory",
+      "returns": 1402,
+      "cumulative_return_pct": 61.43
+    },
+    {
+      "position": 4,
+      "diagnosis": "Diabetes",
+      "returns": 1135,
+      "cumulative_return_pct": 71.46
+    },
+    {
+      "position": 5,
+      "diagnosis": "Digestive",
+      "returns": 1010,
+      "cumulative_return_pct": 80.39
+    },
+    {
+      "position": 6,
+      "diagnosis": "Injury",
+      "returns": 850,
+      "cumulative_return_pct": 87.9
+    },
+    {
+      "position": 7,
+      "diagnosis": "Genitourinary",
+      "returns": 552,
+      "cumulative_return_pct": 92.78
+    },
+    {
+      "position": 8,
+      "diagnosis": "Musculoskeletal",
+      "returns": 471,
+      "cumulative_return_pct": 96.94
+    },
+    {
+      "position": 9,
+      "diagnosis": "Neoplasm",
+      "returns": 341,
+      "cumulative_return_pct": 99.96
+    },
+    {
+      "position": 10,
+      "diagnosis": "Missing",
+      "returns": 5,
+      "cumulative_return_pct": 100.0
+    }
+  ],
+  "quality": [
+    {
+      "rule": "code with no dimension row",
+      "severity": "error",
+      "rows": 0
+    },
+    {
+      "rule": "missing patient key",
+      "severity": "error",
+      "rows": 0
+    },
+    {
+      "rule": "rows lost loading the fact table",
+      "severity": "error",
+      "rows": 0
+    },
+    {
+      "rule": "unknown outcome label",
+      "severity": "error",
+      "rows": 0
+    },
+    {
+      "rule": "missing primary diagnosis",
+      "severity": "warning",
+      "rows": 21
+    },
+    {
+      "rule": "unknown discharge destination",
+      "severity": "warning",
+      "rows": 4680
+    },
+    {
+      "rule": "unknown gender",
+      "severity": "warning",
+      "rows": 3
+    },
+    {
+      "rule": "unknown race",
+      "severity": "warning",
+      "rows": 2273
+    }
+  ]
+}

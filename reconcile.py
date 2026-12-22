@@ -2,13 +2,16 @@
 import csv
 from collections import Counter
 
+INELIGIBLE = {"11", "13", "14", "19", "20", "21"}  # expired or hospice
+
 
 def verify(db, stream):
     expected = Counter()
     for row in csv.DictReader(stream):
+        if row["discharge_disposition_id"] in INELIGIBLE:
+            continue
         n = int(row["number_inpatient"])
-        group = str(n) if n < 2 else "2+"
-        key = (row["age"], group)
+        key = (row["age"], str(n) if n < 2 else "2+")
         expected[key,"encounters"] += 1
         expected[key,"returns"] += int(row["readmitted"] == "<30")
         expected[key,"bed_days"] += int(row["time_in_hospital"])
@@ -17,8 +20,8 @@ def verify(db, stream):
             "SELECT age_band,prior,encounters,returns FROM utilization"):
         actual[(age,group),"encounters"] = count
         actual[(age,group),"returns"] = returns
-    for age, n, days in db.execute("""SELECT label,prior_stays,SUM(days)
-        FROM encounter JOIN age_band USING(age_key) GROUP BY label,prior_stays"""):
+    for age, n, days in db.execute("""SELECT age_band,prior_stays,SUM(days)
+        FROM eligible GROUP BY age_band,prior_stays"""):
         actual[(age,str(n) if n < 2 else "2+"),"bed_days"] += days
     if expected != actual:
         raise ValueError("Cohort totals changed during load")

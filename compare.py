@@ -1,4 +1,4 @@
-"""Cluster bootstrap for a exploratory descriptive contrast."""
+"""Cluster bootstrap for an exploratory descriptive contrast."""
 import json
 import sqlite3
 import random
@@ -7,8 +7,8 @@ import random
 def contrast(db, repeats=500):
     rows = db.execute("""SELECT patient_id, SUM(prior_stays=0), SUM(early*(prior_stays=0)),
         SUM(prior_stays>=2), SUM(early*(prior_stays>=2))
-        FROM encounter JOIN age_band USING(age_key)
-        WHERE label='[60-70)' AND prior_stays<>1 GROUP BY patient_id ORDER BY patient_id""").fetchall()
+        FROM eligible
+        WHERE age_band='[60-70)' AND prior_stays<>1 GROUP BY patient_id ORDER BY patient_id""").fetchall()
     def gap(sample):
         a, b, c, d = map(sum, zip(*(row[1:] for row in sample)))
         return 100*(d/c-b/a) if a and c else None
